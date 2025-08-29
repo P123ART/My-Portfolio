@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">my<span>.dev</span></div>
+    <nav>
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Namaste, I'm <span class="highlight">Parth Pandey</span> 👋</h1>
+    <p>
+      Developer by day, terminal whisperer by night. I build fast, accessible, no-drama web apps and automation that just… works. Old-school discipline, new-school polish.
+    </p>
+    <div class="tags">
+      <span>#HTML</span><span>#CSS</span><span>#JavaScript</span><span>#React Js</span><span>#MERN</span>
+    </div>
+    <div class="buttons">
+      <a href="#projects" class="btn primary">View Projects →</a>
+      <a href="#contact" class="btn secondary">Hire Me</a>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>Selected Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <h3>Bone Fracture Detection(CNN)</h3>
+        <p>Deep-learning model for fracture detection on radiographs, packaged for real-time triage and clinician review.</p>
+        <div class="tech"><span>CNN</span><span>Pandas/Numpy</span><span>Open CV</span></div>
+      </div>
+      <div class="project-card">
+        <h3>Users Management via Ansible</h3>
+        <p>Automates team access: reproducible users/groups with dynamic inventory for AWS EC2 discovery.</p>
+        <div class="tech"><span>Ansible</span><span>AWS</span><span>YAML</span></div>
+      </div>
+      <div class="project-card">
+        <h3>CLI Toolbox</h3>
+        <p>Handy Linux utilities wrapping netstat/ss, SSH key ops, and health checks with crisp UX.</p>
+        <div class="tech"><span>Bash</span><span>Python</span><span>TUI</span></div>
+      </div>
+    </div>
+  </section>
+    <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <div class="skill-list">
+      <div class="skill">
+        <span>HTML</span>
+        <div class="bar"><div class="fill" style="width: 90%;"></div></div>
+      </div>
+      <div class="skill">
+        <span>CSS</span>
+        <div class="bar"><div class="fill" style="width: 85%;"></div></div>
+      </div>
+      <div class="skill">
+        <span>JavaScript</span>
+        <div class="bar"><div class="fill" style="width: 80%;"></div></div>
+      </div>
+      <div class="skill">
+        <span>React JS</span>
+        <div class="bar"><div class="fill" style="width: 75%;"></div></div>
+      </div>
+      <div class="skill">
+        <span>DevOps</span>
+        <div class="bar"><div class="fill" style="width: 70%;"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="experience">
+    <h2>Experience</h2>
+    <div class="timeline">
+      <div class="exp-card">
+        <h3>Software Developer Intern</h3>
+        <p><strong>XYZ Company</strong> | Jan 2024 – Jun 2024</p>
+        <p>Worked on full-stack web applications, optimized APIs, and automated CI/CD pipelines.</p>
+      </div>
+      <div class="exp-card">
+        <h3>Freelance Web Developer</h3>
+        <p><strong>Self-employed</strong> | 2023 – Present</p>
+        <p>Developed portfolio websites and automation scripts for clients using React and Python.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn primary">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Your Name. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
